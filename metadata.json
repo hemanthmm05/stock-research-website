@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Bullseye Research Terminal",
+  "description": "Professional-grade financial intelligence platform featuring real-time market insights, AI-powered research analysis, and institutional-grade reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
